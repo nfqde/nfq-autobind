@@ -1,4 +1,4 @@
-/* eslint-disable jsdoc/check-indentation, security/detect-object-injection, func-names */
+/* eslint-disable jsdoc/check-indentation, func-names */
 // eslint-disable-next-line @typescript-eslint/no-unsafe-function-type
 type MethodNames<T> = {[K in keyof T]: T[K] extends Function ? K : never}[keyof T];
 
