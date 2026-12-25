@@ -1,8 +1,6 @@
 {
   "compilerOptions": {
     "allowJs": true,
-    "baseUrl": "./",
-    "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
     "incremental": true,
     "isolatedModules": false,
@@ -10,20 +8,24 @@
     "lib": ["dom", "dom.iterable", "esnext"],
     "module": "ESNext",
     "moduleResolution": "Bundler",
+    "noEmit": true,
     "noImplicitAny": true,
     "paths": {},
     "resolveJsonModule": true,
     "skipLibCheck": true,
     "strict": true,
     "strictPropertyInitialization": true,
-    "declarationDir": "types",
-    "declaration": true,
-    "emitDeclarationOnly": true,
     "experimentalDecorators": true,
     "useDefineForClassFields": true,
     "target": "ESNext",
     "types": ["node", "cypress"]
   },
-  "include": ["src/**/*.ts", "src/**/*.tsx"],
-  "exclude": ["node_modules", "dist"]
+  "include": [
+    "babel.config.js",
+    "eslint.config.mjs",
+    "rollup.config.mjs",
+    "src/**/*.ts",
+    "src/**/*.tsx"
+  ],
+  "exclude": ["node_modules", "dist", "types"]
 }
