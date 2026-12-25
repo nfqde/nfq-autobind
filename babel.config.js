@@ -1,12 +1,21 @@
 module.exports = {
     comments: false,
     env: {test: {plugins: ['istanbul']}},
+    overrides: [
+        {
+            parserOpts: {plugins: ['typescript']},
+            test: /\.ts$/u
+        },
+        {
+            presets: [['@babel/preset-react']],
+            test: /\.[jt]sx$/u
+        }
+    ],
     plugins: [
         ['@babel/plugin-proposal-decorators', {version: '2023-11'}],
-        ['@babel/plugin-proposal-class-properties', {loose: false}],
+        ['@babel/plugin-transform-class-properties', {loose: false}],
         '@babel/plugin-transform-class-static-block',
         '@babel/plugin-transform-typescript',
-        '@babel/plugin-syntax-import-assertions',
         ['styled-components', {
             fileName: true,
             preprocess: false,
@@ -16,7 +25,6 @@ module.exports = {
     ],
     presets: [
         ['@babel/preset-env', {modules: false}],
-        ['@babel/preset-react'],
         ['@babel/preset-typescript']
     ]
 };
