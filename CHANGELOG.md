@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.1.5](https://github.com/nfqde/nfq-npm-modules-template/compare/v1.1.4...v1.1.5) (2026-12-26)
+
+
+### Bug Fixes
+
+* **Cypress:** accept every host in the component dev server ([#19](https://github.com/nfqde/nfq-npm-modules-template/issues/19)) ([3d880de](https://github.com/nfqde/nfq-npm-modules-template/commit/3d880de29bc8830e3d59c56e7e00618eb8bff749))
+
 ### [1.1.4](https://github.com/nfqde/nfq-npm-modules-template/compare/v1.1.3...v1.1.4) (2025-05-17)
 
 
